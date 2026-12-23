@@ -8,3 +8,6 @@
 
 ### 3. Container Health Check
 ![Health Check](screenshots/health-check.png)
+
+### 4. Container Lifecycle
+![Container Lifecycle](screenshots/container-lifecycle.png)
