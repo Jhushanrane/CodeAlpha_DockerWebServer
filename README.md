@@ -1,13 +1,13 @@
 ## Project Screenshots
 
 ### 1. Website
-![Website](screenshots/website.png)
+![Website](./screenshots/website.png)
 
 ### 2. Running Docker Container
-![Docker Container](screenshots/docker-container.png)
+![Docker Container](./screenshots/docker-container.png)
 
 ### 3. Container Health Check
-![Health Check](screenshots/health-check.png)
+![Health Check](./screenshots/health-check.png)
 
 ### 4. Container Lifecycle
-![Container Lifecycle](screenshots/container-lifecycle.png)
+![Container Lifecycle](./screenshots/container-lifecycle.png)
